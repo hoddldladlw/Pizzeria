@@ -21,9 +21,18 @@ public class Pedido {
     }
     public void mostrarPedido(){
         System.out.println("Nombre cliente: " + nombreCliente);
+        System.out.println("Pedido:");
         for(int i = 0; i< pizzas.size(); i++ ){
             pizzas.get(i).mostrarInfo();
         }
     }
+    public double cacularPedido(){
+        double total = 0;
+        for (int i = 0; i< pizzas.size(); i++) {
+            total = total + pizzas.get(i).getPrecio();
+        }
+        return total;
+    }
+
 
 }

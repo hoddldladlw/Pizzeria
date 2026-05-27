@@ -30,6 +30,9 @@ public class Pizza {
         this.precio = precio;
     }
     public void mostrarInfo(){
-        System.out.println("Pizza: " + nombre + "Tamano: " + tamano + " Precio:" + precio);
+        System.out.println("Nombre de pizza: " + nombre);
+        System.out.println("Tamaño: " + tamano);
+        System.out.println("Precio: " + precio);
+        System.out.println("----------------------------------------");
     }
 }
